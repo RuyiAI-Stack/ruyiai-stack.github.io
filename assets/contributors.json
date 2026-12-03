@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T13:34:52.274Z",
+  "generatedAt": "2026-12-03T17:51:24.619Z",
   "repos": [
     "buddy-compiler/buddy-mlir",
     "RuyiAI-Stack/ruyiai-stack.github.io",
@@ -210,6 +210,12 @@
       "html_url": "https://github.com/amanchhaparia"
     },
     {
+      "login": "xyyy1420",
+      "id": 105905560,
+      "avatar_url": "https://avatars.githubusercontent.com/u/105905560?v=4",
+      "html_url": "https://github.com/xyyy1420"
+    },
+    {
       "login": "EllisLambda",
       "id": 18545102,
       "avatar_url": "https://avatars.githubusercontent.com/u/18545102?v=4",
@@ -238,12 +244,6 @@
       "id": 58350195,
       "avatar_url": "https://avatars.githubusercontent.com/u/58350195?v=4",
       "html_url": "https://github.com/LiuYang328"
-    },
-    {
-      "login": "xyyy1420",
-      "id": 105905560,
-      "avatar_url": "https://avatars.githubusercontent.com/u/105905560?v=4",
-      "html_url": "https://github.com/xyyy1420"
     },
     {
       "login": "guessmewho123888",
