@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T17:51:24.619Z",
+  "generatedAt": "2026-12-04T22:59:19.384Z",
   "repos": [
     "buddy-compiler/buddy-mlir",
     "RuyiAI-Stack/ruyiai-stack.github.io",
@@ -90,6 +90,12 @@
       "html_url": "https://github.com/Jiajun-Ji"
     },
     {
+      "login": "jiaan-clone",
+      "id": 257489803,
+      "avatar_url": "https://avatars.githubusercontent.com/u/257489803?v=4",
+      "html_url": "https://github.com/jiaan-clone"
+    },
+    {
       "login": "Guan-schoolmate",
       "id": 63309391,
       "avatar_url": "https://avatars.githubusercontent.com/u/63309391?v=4",
@@ -100,12 +106,6 @@
       "id": 56971484,
       "avatar_url": "https://avatars.githubusercontent.com/u/56971484?v=4",
       "html_url": "https://github.com/taiqzheng"
-    },
-    {
-      "login": "jiaan-clone",
-      "id": 257489803,
-      "avatar_url": "https://avatars.githubusercontent.com/u/257489803?v=4",
-      "html_url": "https://github.com/jiaan-clone"
     },
     {
       "login": "SForeKeeper",
