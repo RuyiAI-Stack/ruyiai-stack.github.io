@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T22:36:07.906Z",
+  "generatedAt": "2026-12-06T22:37:57.761Z",
   "repos": [
     "buddy-compiler/buddy-mlir",
     "RuyiAI-Stack/ruyiai-stack.github.io",
@@ -9,7 +9,7 @@
     "RuyiAI-Stack/llvm-project"
   ],
   "forkPolicy": "fork repos count only commits ahead of upstream parent",
-  "count": 95,
+  "count": 96,
   "contributors": [
     {
       "login": "zhanghb97",
@@ -360,6 +360,12 @@
       "html_url": "https://github.com/LeiWang1999"
     },
     {
+      "login": "BHbean",
+      "id": 66934674,
+      "avatar_url": "https://avatars.githubusercontent.com/u/66934674?v=4",
+      "html_url": "https://github.com/BHbean"
+    },
+    {
       "login": "Anchen798",
       "id": 115343908,
       "avatar_url": "https://avatars.githubusercontent.com/u/115343908?v=4",
@@ -444,12 +450,6 @@
       "html_url": "https://github.com/AkunCube"
     },
     {
-      "login": "BHbean",
-      "id": 66934674,
-      "avatar_url": "https://avatars.githubusercontent.com/u/66934674?v=4",
-      "html_url": "https://github.com/BHbean"
-    },
-    {
       "login": "cmx-Y",
       "id": 74349932,
       "avatar_url": "https://avatars.githubusercontent.com/u/74349932?v=4",
@@ -520,6 +520,12 @@
       "id": 203536150,
       "avatar_url": "https://avatars.githubusercontent.com/u/203536150?v=4",
       "html_url": "https://github.com/GradientRipple"
+    },
+    {
+      "login": "fernchen",
+      "id": 23446810,
+      "avatar_url": "https://avatars.githubusercontent.com/u/23446810?v=4",
+      "html_url": "https://github.com/fernchen"
     },
     {
       "login": "github-actions[bot]",
