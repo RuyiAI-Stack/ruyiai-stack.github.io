@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T06:04:56.188Z",
+  "generatedAt": "2026-12-15T12:27:42.825Z",
   "repos": [
     "buddy-compiler/buddy-mlir",
     "RuyiAI-Stack/ruyiai-stack.github.io",
@@ -9,7 +9,7 @@
     "RuyiAI-Stack/llvm-project"
   ],
   "forkPolicy": "fork repos count only commits ahead of upstream parent",
-  "count": 96,
+  "count": 97,
   "contributors": [
     {
       "login": "zhanghb97",
@@ -306,16 +306,16 @@
       "html_url": "https://github.com/SJM946"
     },
     {
-      "login": "BrokenArrow1404",
-      "id": 43647008,
-      "avatar_url": "https://avatars.githubusercontent.com/u/43647008?v=4",
-      "html_url": "https://github.com/BrokenArrow1404"
-    },
-    {
       "login": "harrisonGPU",
       "id": 57025411,
       "avatar_url": "https://avatars.githubusercontent.com/u/57025411?v=4",
       "html_url": "https://github.com/harrisonGPU"
+    },
+    {
+      "login": "BrokenArrow1404",
+      "id": 43647008,
+      "avatar_url": "https://avatars.githubusercontent.com/u/43647008?v=4",
+      "html_url": "https://github.com/BrokenArrow1404"
     },
     {
       "login": "hharryz",
@@ -330,24 +330,6 @@
       "html_url": "https://github.com/LHY-24"
     },
     {
-      "login": "jackfiled",
-      "id": 66121838,
-      "avatar_url": "https://avatars.githubusercontent.com/u/66121838?v=4",
-      "html_url": "https://github.com/jackfiled"
-    },
-    {
-      "login": "enanandesu",
-      "id": 146453031,
-      "avatar_url": "https://avatars.githubusercontent.com/u/146453031?v=4",
-      "html_url": "https://github.com/enanandesu"
-    },
-    {
-      "login": "NaOHCC",
-      "id": 46294137,
-      "avatar_url": "https://avatars.githubusercontent.com/u/46294137?v=4",
-      "html_url": "https://github.com/NaOHCC"
-    },
-    {
       "login": "WLFJ",
       "id": 49600975,
       "avatar_url": "https://avatars.githubusercontent.com/u/49600975?v=4",
@@ -358,6 +340,30 @@
       "id": 34334180,
       "avatar_url": "https://avatars.githubusercontent.com/u/34334180?v=4",
       "html_url": "https://github.com/LeiWang1999"
+    },
+    {
+      "login": "NaOHCC",
+      "id": 46294137,
+      "avatar_url": "https://avatars.githubusercontent.com/u/46294137?v=4",
+      "html_url": "https://github.com/NaOHCC"
+    },
+    {
+      "login": "enanandesu",
+      "id": 146453031,
+      "avatar_url": "https://avatars.githubusercontent.com/u/146453031?v=4",
+      "html_url": "https://github.com/enanandesu"
+    },
+    {
+      "login": "jackfiled",
+      "id": 66121838,
+      "avatar_url": "https://avatars.githubusercontent.com/u/66121838?v=4",
+      "html_url": "https://github.com/jackfiled"
+    },
+    {
+      "login": "RickyM-Hub",
+      "id": 301642292,
+      "avatar_url": "https://avatars.githubusercontent.com/u/301642292?v=4",
+      "html_url": "https://github.com/RickyM-Hub"
     },
     {
       "login": "BHbean",
