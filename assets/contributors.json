@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T19:47:22.305Z",
+  "generatedAt": "2026-12-21T22:50:29.054Z",
   "repos": [
     "buddy-compiler/buddy-mlir",
     "RuyiAI-Stack/ruyiai-stack.github.io",
@@ -120,6 +120,12 @@
       "html_url": "https://github.com/Joejiong"
     },
     {
+      "login": "Yranger",
+      "id": 102284075,
+      "avatar_url": "https://avatars.githubusercontent.com/u/102284075?v=4",
+      "html_url": "https://github.com/Yranger"
+    },
+    {
       "login": "FloatingcloudKnight",
       "id": 100988241,
       "avatar_url": "https://avatars.githubusercontent.com/u/100988241?v=4",
@@ -142,12 +148,6 @@
       "id": 73006005,
       "avatar_url": "https://avatars.githubusercontent.com/u/73006005?v=4",
       "html_url": "https://github.com/6somehow"
-    },
-    {
-      "login": "Yranger",
-      "id": 102284075,
-      "avatar_url": "https://avatars.githubusercontent.com/u/102284075?v=4",
-      "html_url": "https://github.com/Yranger"
     },
     {
       "login": "Origami404",
@@ -208,6 +208,12 @@
       "id": 64468582,
       "avatar_url": "https://avatars.githubusercontent.com/u/64468582?v=4",
       "html_url": "https://github.com/amanchhaparia"
+    },
+    {
+      "login": "RickyM-Hub",
+      "id": 301642292,
+      "avatar_url": "https://avatars.githubusercontent.com/u/301642292?v=4",
+      "html_url": "https://github.com/RickyM-Hub"
     },
     {
       "login": "xyyy1420",
@@ -306,16 +312,16 @@
       "html_url": "https://github.com/SJM946"
     },
     {
-      "login": "harrisonGPU",
-      "id": 57025411,
-      "avatar_url": "https://avatars.githubusercontent.com/u/57025411?v=4",
-      "html_url": "https://github.com/harrisonGPU"
-    },
-    {
       "login": "BrokenArrow1404",
       "id": 43647008,
       "avatar_url": "https://avatars.githubusercontent.com/u/43647008?v=4",
       "html_url": "https://github.com/BrokenArrow1404"
+    },
+    {
+      "login": "harrisonGPU",
+      "id": 57025411,
+      "avatar_url": "https://avatars.githubusercontent.com/u/57025411?v=4",
+      "html_url": "https://github.com/harrisonGPU"
     },
     {
       "login": "hharryz",
@@ -330,6 +336,24 @@
       "html_url": "https://github.com/LHY-24"
     },
     {
+      "login": "jackfiled",
+      "id": 66121838,
+      "avatar_url": "https://avatars.githubusercontent.com/u/66121838?v=4",
+      "html_url": "https://github.com/jackfiled"
+    },
+    {
+      "login": "enanandesu",
+      "id": 146453031,
+      "avatar_url": "https://avatars.githubusercontent.com/u/146453031?v=4",
+      "html_url": "https://github.com/enanandesu"
+    },
+    {
+      "login": "NaOHCC",
+      "id": 46294137,
+      "avatar_url": "https://avatars.githubusercontent.com/u/46294137?v=4",
+      "html_url": "https://github.com/NaOHCC"
+    },
+    {
       "login": "WLFJ",
       "id": 49600975,
       "avatar_url": "https://avatars.githubusercontent.com/u/49600975?v=4",
@@ -340,30 +364,6 @@
       "id": 34334180,
       "avatar_url": "https://avatars.githubusercontent.com/u/34334180?v=4",
       "html_url": "https://github.com/LeiWang1999"
-    },
-    {
-      "login": "NaOHCC",
-      "id": 46294137,
-      "avatar_url": "https://avatars.githubusercontent.com/u/46294137?v=4",
-      "html_url": "https://github.com/NaOHCC"
-    },
-    {
-      "login": "enanandesu",
-      "id": 146453031,
-      "avatar_url": "https://avatars.githubusercontent.com/u/146453031?v=4",
-      "html_url": "https://github.com/enanandesu"
-    },
-    {
-      "login": "jackfiled",
-      "id": 66121838,
-      "avatar_url": "https://avatars.githubusercontent.com/u/66121838?v=4",
-      "html_url": "https://github.com/jackfiled"
-    },
-    {
-      "login": "RickyM-Hub",
-      "id": 301642292,
-      "avatar_url": "https://avatars.githubusercontent.com/u/301642292?v=4",
-      "html_url": "https://github.com/RickyM-Hub"
     },
     {
       "login": "BHbean",
