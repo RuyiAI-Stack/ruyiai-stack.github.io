@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T21:04:27.715Z",
+  "generatedAt": "2026-12-24T21:01:12.828Z",
   "repos": [
     "buddy-compiler/buddy-mlir",
     "RuyiAI-Stack/ruyiai-stack.github.io",
@@ -9,7 +9,7 @@
     "RuyiAI-Stack/llvm-project"
   ],
   "forkPolicy": "fork repos count only commits ahead of upstream parent",
-  "count": 97,
+  "count": 98,
   "contributors": [
     {
       "login": "zhanghb97",
@@ -592,6 +592,12 @@
       "id": 131972872,
       "avatar_url": "https://avatars.githubusercontent.com/u/131972872?v=4",
       "html_url": "https://github.com/laz174"
+    },
+    {
+      "login": "ecall73",
+      "id": 182125416,
+      "avatar_url": "https://avatars.githubusercontent.com/u/182125416?v=4",
+      "html_url": "https://github.com/ecall73"
     }
   ]
 }
